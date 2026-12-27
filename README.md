@@ -62,3 +62,4 @@ Spend ten minutes in After Capture Tasks before your first real screenshot. Set 
 ShareX is an open-source project and the name and logo belong to its respective owners. Windows is a trademark of Microsoft Corporation. Version behavior and bundled tools may change between releases, so check the project page for current details.
 
 <!-- m:b1002fb76e -->
+
